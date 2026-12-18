@@ -1,10 +1,28 @@
+<p align="center"><img src="https://raw.githubusercontent.com/vidassets/vidassets-claude-plugin/main/assets/banner.jpg" alt="VidAssets for Claude: ask for the sound, get the files." width="100%"></p>
+
 # VidAssets for Claude
 
-Search and download human-made, royalty-free music and sound effects from [VidAssets](https://www.vidassets.io) without leaving Claude. This plugin connects Claude to the VidAssets server at `https://www.vidassets.io/mcp` and adds skills that teach Claude good workflows: finding music from a description of your video, pulling stems that fit a key and tempo, doing a sound-effects pass over an edit, and keeping downloads organised in your project.
+Search and download human-made, royalty-free music and sound effects from [VidAssets](https://www.vidassets.io) without leaving Claude. Describe what your video needs in plain words: Claude searches the library by genre, mood, BPM, key and more, plays you the previews, and saves only the files you pick into your project, down to single stems.
 
-## What you need
+This plugin connects Claude to the VidAssets server at `https://www.vidassets.io/mcp` and adds skills that teach Claude good workflows for video work.
 
-A paid VidAssets plan (Creator, Pro, Team or a lifetime plan) or a purchased pack, Lifetime sound effects or Lifetime music. Free accounts can't download through this connection. Plans are described at [vidassets.io/ai](https://www.vidassets.io/ai).
+<p align="center"><img src="https://raw.githubusercontent.com/vidassets/vidassets-claude-plugin/main/assets/music.png" alt="Ask for cinematic tracks with stems in A minor, listen to the previews, and the stems are saved into your project." width="100%"></p>
+
+## What it does
+
+**Stems, filtered by part.** Every stem of a track comes as its own file, all starting at the same point. Ask for "just the strings and the bass" and get exactly those.
+
+<p align="center"><img src="https://raw.githubusercontent.com/vidassets/vidassets-claude-plugin/main/assets/stems.png" alt="A track's seven stems, with the strings and bass picked for download." width="100%"></p>
+
+**Music that mixes with what you have.** Name a key and a tempo range, and Claude finds tracks, loops and tonal sounds in that key, its relative major or minor, and its neighbours on the circle of fifths.
+
+<p align="center"><img src="https://raw.githubusercontent.com/vidassets/vidassets-claude-plugin/main/assets/keys.png" alt="A key wheel with A minor selected and C major, E minor and D minor marked as compatible." width="100%"></p>
+
+**Sound effects for every cut.** Search by type, length, intensity and character, pick alternative mixes (dark, distant and so on) by name, and hear them before anything is downloaded.
+
+<p align="center"><img src="https://raw.githubusercontent.com/vidassets/vidassets-claude-plugin/main/assets/sfx.png" alt="Three short whoosh sound effects with previews." width="100%"></p>
+
+**Files ready for the edit.** Every file comes with its role (full mix, version, stem, variant), label, BPM, key and length, and a suggested folder, so Claude Code can save it into your project and place it on the timeline.
 
 ## Install
 
@@ -15,14 +33,16 @@ In Claude Code:
 /plugin install vidassets@vidassets
 ```
 
-In Claude (web, desktop) and Cowork, install it from the plugin directory once it's listed.
+In Claude (web, desktop) and Cowork, install it from the plugin directory.
 
 ## Sign in
 
 - **Claude Code:** run `/mcp`, choose `vidassets` and sign in with your VidAssets account in the browser window that opens, then press Allow.
 - **Claude and Cowork:** open the plugin page, go to Connectors and connect VidAssets.
 
-## What's inside
+You need a VidAssets account. Paid plans (Creator, Pro, Team and the lifetime plans) include the whole library; Lifetime music, Lifetime sound effects and sound packs include what they cover. Plans are described at [vidassets.io/ai](https://www.vidassets.io/ai).
+
+## Skills
 
 | Skill | Use it for |
 |---|---|
