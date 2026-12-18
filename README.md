@@ -11,7 +11,7 @@ A paid VidAssets plan (Creator, Pro, Team or a lifetime plan) or a purchased pac
 In Claude Code:
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add tilenrojko/vidassets-claude-plugin
 /plugin install vidassets@vidassets
 ```
 
