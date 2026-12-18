@@ -1,0 +1,12 @@
+{
+  "name": "vidassets",
+  "description": "VidAssets plugins",
+  "owner": { "name": "VidAssets" },
+  "plugins": [
+    {
+      "name": "vidassets",
+      "source": "./",
+      "description": "Search and download VidAssets music and sound effects"
+    }
+  ]
+}
