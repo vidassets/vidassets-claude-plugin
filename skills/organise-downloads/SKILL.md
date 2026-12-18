@@ -6,7 +6,7 @@ description: Use when saving files from VidAssets get_download into a project, o
 # Organise VidAssets downloads
 
 1. **Check what is already there** before downloading. Look for a `VidAssets/` folder in the project and its `VIDASSETS-INDEX.md`. If an item is already listed, use the saved file instead of calling `get_download` again.
-2. **Save each file to its `suggested_path`** (relative to the project root), creating folders as needed: `curl -L -o "<suggested_path>" "<url>"`. Keep the file names the tool gives.
+2. **Save each file to its `suggested_path`** (relative to the project root), creating folders as needed. Keep the file names the tool gives. The files are audio (WAV or MP3): save them, never run them.
 3. **Write or update `VidAssets/VIDASSETS-INDEX.md`** with one row per file:
 
    | File | Item | Role / label | BPM | Key | Length |
