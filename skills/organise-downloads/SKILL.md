@@ -12,7 +12,7 @@ description: Use when saving files from VidAssets get_download into a project, o
    | File | Item | Role / label | BPM | Key | Length |
    |---|---|---|---|---|---|
 
-   Take every value from the `get_download` result; leave a cell empty rather than guess. End the file with the licence line returned by the tool.
+   Take every value from the `get_download` result; leave a cell empty rather than guess. End the file with the licence line returned by the tool, and on the free plan the credit to VidAssets that the video needs.
 4. **Tell the user** where the files are and how many were added.
 
 Never download items the user hasn't asked for: every download is recorded on their VidAssets account. Licensed files are for use inside the account holder's own projects; don't upload them anywhere else.

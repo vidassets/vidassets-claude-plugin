@@ -2,7 +2,7 @@
 
 # VidAssets for Claude
 
-Search and download human-made, royalty-free music and sound effects from [VidAssets](https://www.vidassets.io) without leaving Claude. Describe what your video needs in plain words: Claude searches the library by genre, mood, BPM, key and more, plays you the previews, and saves only the files you pick into your project, down to single stems.
+Search and download human-made, royalty-free music and sound effects from [VidAssets](https://www.vidassets.io) without leaving Claude. Describe what your video needs in plain words: Claude searches the library by genre, mood, BPM, key and more, gives you preview links to listen to, and saves only the files you pick into your project, down to single stems.
 
 This plugin connects Claude to the VidAssets server at `https://www.vidassets.io/mcp` and adds skills that teach Claude good workflows for video work.
 
@@ -26,21 +26,21 @@ This plugin connects Claude to the VidAssets server at `https://www.vidassets.io
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add vidassets/vidassets-claude-plugin
-/plugin install vidassets@vidassets
-```
-
-In Claude (web, desktop) and Cowork, install it from the plugin directory.
+Install VidAssets from the plugin directory in Claude, Cowork or Claude Code. Setup steps for each app are at [vidassets.io/ai](https://www.vidassets.io/ai).
 
 ## Sign in
 
 - **Claude Code:** run `/mcp`, choose `vidassets` and sign in with your VidAssets account in the browser window that opens, then press Allow.
 - **Claude and Cowork:** open the plugin page, go to Connectors and connect VidAssets.
 
-You need a VidAssets account. Paid plans (Creator, Pro, Team and the lifetime plans) include the whole library; Lifetime music, Lifetime sound effects and sound packs include what they cover. Plans are described at [vidassets.io/ai](https://www.vidassets.io/ai).
+You need a VidAssets account; every plan works, the free one too.
+
+- **Free plan:** 1 music track and 5 sound effects or musical elements a month, with a credit to VidAssets in your video.
+- **Free trial:** a set number of downloads until the first payment.
+- **Paid plans** (Creator, Pro, Team and the lifetime plans): the whole library, with no monthly limit.
+- **Single purchases:** Lifetime music, Lifetime sound effects and sound packs include what they cover.
+
+Ask Claude "how many downloads do I have left?" to see your allowance. Plans are described at [vidassets.io/ai](https://www.vidassets.io/ai).
 
 ## Skills
 
